@@ -1,0 +1,3 @@
+[submodule "RNG_Game"]
+	path = RNG_Game
+	url = https://github.com/mahelika/RNG_Game.git
